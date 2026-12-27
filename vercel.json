@@ -1,1 +1,1 @@
-{"cleanUrls": true, "trailingSlash": false, "redirects": [{"source": "/terminos", "destination": "/condiciones-del-servicio", "permanent": true}, {"source": "/privacidad", "destination": "/politica-de-privacidad", "permanent": true}, {"source": "/eliminacion-de-datos", "destination": "/eliminacion-de-datos-de-usuario", "permanent": true}]}
+{"cleanUrls": true, "trailingSlash": false}
